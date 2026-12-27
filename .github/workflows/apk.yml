@@ -5,7 +5,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
-      - run: unzip -o NocheZombie.zip
+      - run: unzip -o NocheZombIA.zip
       - run: curl -fL -o app/src/main/assets/three.min.js https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js
       - uses: actions/setup-java@v4
         with: { distribution: temurin, java-version: 17 }
